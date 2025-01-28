@@ -17,19 +17,17 @@ Desarrollar e implementar un sistema web de gestión veterinaria para mascotas, 
 #### **Objetivos específicos**  
 - Diseñar una interfaz intuitiva que permita gestionar citas, vacunaciones y tratamientos de forma eficiente.  
 - Implementar un sistema de notificaciones automatizadas para recordar citas y vacunas.  
-- Establecer un módulo de historial médico para un seguimiento detallado de las mascotas.  
-- Integrar una base de datos robusta utilizando SQL Server para gestionar la información de manera segura.  
-- Garantizar el uso de herramientas colaborativas, como GitHub, para un desarrollo ágil y eficiente.  
+- Establecer un módulo de historial médico para un seguimiento detallado de las mascotas.
 
 ---
 
 ### **1.3 Alcance**  
 El sistema abarcará las siguientes funcionalidades:  
-- Gestión de usuarios (dueños, veterinarios y administradores).  
-- Registro y programación de citas, vacunas y tratamientos.  
-- Notificaciones automáticas mediante correo electrónico o SMS.  
+- Gestión de usuarios (clientes y administrador).  
+- Registro y programación de citas.  
+- Notificaciones automáticas(recordatorio).  
 - Seguimiento del historial médico de cada mascota.  
-- Generación de reportes médicos y administrativos en tiempo real.  
+- Generación de reportes(informes).
 
 ---
 
@@ -37,15 +35,14 @@ El sistema abarcará las siguientes funcionalidades:
 
 ### **2.1 Resumen de necesidades de los interesados**  
 - **Dueños de mascotas:** Necesitan una plataforma que les facilite la programación de citas, recordatorios de vacunación y acceso al historial médico de sus mascotas.  
-- **Veterinarios:** Requieren herramientas para gestionar las consultas, registrar tratamientos y mantener un historial clínico organizado.  
-- **Administradores de clínicas:** Buscan simplificar la gestión de citas y reportes mediante un sistema centralizado.  
+- **Veterinarios:** Requieren herramientas para gestionar las consultas, registrar mascotas y mantener un historial clínico organizado.    
 
 ---
 
 ### **2.2 Roadmap del producto**  
 1. **Fase 1:** Investigación y análisis de requerimientos.  
 2. **Fase 2:** Diseño del sistema y modelado de la base de datos.  
-3. **Fase 3:** Desarrollo del backend en ASP.NET C# y frontend responsivo.  
+3. **Fase 3:** Desarrollo del backend con ASP.NET Core MVC y base de datos MySQL.  
 4. **Fase 4:** Implementación del sistema de notificaciones y gestión de historial médico.  
 5. **Fase 5:** Pruebas, despliegue y capacitación de usuarios.  
 
